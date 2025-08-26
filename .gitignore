@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data & models (keep a tiny sample if needed)
+data/
+*.csv
+creditcard.csv
+*.xlsx
+*.parquet
+*.pkl
+
+# Logs
+logs/
+*.log
+
+
